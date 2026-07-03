@@ -27,4 +27,13 @@ class LoginRequest extends FormRequest
             'password' => ['required', 'string']
         ];
     }
+
+    public function messages(): array
+    {
+        return [
+            'email.required' => 'Введите email',
+            'email.email' => 'Введите корректный email',
+            'password.required' => 'Введите пароль',
+        ];
+    }
 }

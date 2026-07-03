@@ -28,4 +28,17 @@ class RegisterRequest extends FormRequest
             'password' => ['required', 'string', 'min:4', 'confirmed'],
         ];
     }
+
+    public function messages(): array
+    {
+        return [
+            'name.required' => 'Введите имя',
+            'email.required' => 'Введите email',
+            'email.email' => 'Введите корректный email',
+            'email.unique' => 'Пользователь с таким email уже существует',
+            'password.required' => 'Введите пароль',
+            'password.min' => 'Пароль должен быть не менее 4 символов',
+            'password.confirmed' => 'Пароли не совпадают',
+        ];
+    }
 }
