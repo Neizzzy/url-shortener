@@ -26,3 +26,9 @@ Route::middleware('guest')->group(function () {
 Route::post('/logout', [AuthController::class, 'logout'])
     ->name('logout')
     ->middleware('auth');
+
+Route::resource('links', LinkController::class)
+    ->except(['edit', 'update']);
+
+Route::get('/{code}', [LinkController::class, 'redirect'])
+    ->name('links.redirect');
