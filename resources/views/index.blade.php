@@ -5,7 +5,7 @@
         <div class="d-flex flex-column align-items-center gap-2">
             @auth()
                 <h1>Добро пожаловать, <span class="bg-warning text-dark">{{ auth()->user()->name }}!</span></h1>
-                <a href="" class="btn btn-warning">Перейти к ссылкам</a>
+                <a href="{{ route('links.index') }}" class="btn btn-warning">Перейти к ссылкам</a>
             @endauth
 
             @guest()

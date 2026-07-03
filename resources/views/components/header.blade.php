@@ -1,7 +1,7 @@
 <header class="container">
     <nav class="navbar navbar-expand-md px-3">
         <div class="container-fluid px-0">
-            <a class="navbar-brand" href="/">Url/Shortener</a>
+            <a class="navbar-brand fw-bold" href="/">Url/Shortener</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -9,7 +9,7 @@
                 <ul class="navbar-nav">
                     @auth()
                         <li class="nav-item">
-                            <a class="nav-link" href="">Мои ссылки</a>
+                            <a class="nav-link" href="{{ route('links.index') }}">Мои ссылки</a>
                         </li>
                     @endauth
                 </ul>
